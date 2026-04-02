@@ -47,7 +47,6 @@ See [`Verb-Categorization/README.md`](Verb-Categorization/README.md) for the ful
 | ------ | ----------------------------------------------------------------------------------------- |
 | BHS    | Biblia Hebraica Stuttgartensia — the standard critical edition of the Hebrew Bible        |
 | BDB    | Brown-Driver-Briggs Hebrew and English Lexicon — primary reference for lemmas and glosses |
-| CATSS  | Computer Assisted Tools for Septuagint Studies — morphologically tagged Hebrew/Greek text |
 
 ---
 
